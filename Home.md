@@ -16,7 +16,7 @@
 &nbsp;
 
 # **Introduction**
-- Lightweight API that other mods can use to add new Axolotl Variants Variants while keeping compatibility with each other
+- Lightweight API that other mods can use to add new Axolotl Variants bwhile keeping compatibility with each other
 - Does not any new variants on its own
 - Gives the possibility to add custom Axolotl Bucket Item models for modded variants
 
