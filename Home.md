@@ -24,6 +24,6 @@
 # Out-Of-The-Box-Features
 - Appends a tooltip for Axolotl Buckets that shows the **age**, **variant** and **mod** it comes from
 - Changes the Axolotl Bucket Item Texture for all the vanilla variants to match the variant texture (Textures made by [VRAXX](https://github.com/NewSrVraxx))
-
+- Migrates pre-1.20.5 Axolotl Buckets to More Axolotl Variants API's data component.
 
 See [v1](/v1) documentation, and [v2](/v2) documentation.
